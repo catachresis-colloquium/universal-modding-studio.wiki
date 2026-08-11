@@ -6,7 +6,7 @@ kind: page
 
 # Home
 
-Welcome to the Universal Modding Studio (UMS). UMS is an independent authoring, generation, validation and packaging platform for game worlds, systems, agents, narratives and rules. It allows you to mod IDApTIK and other profiles with robust procedural generation and validation pipelines.
+Welcome to the Unified Modding Studio (UMS). UMS is an independent authoring, generation, validation and packaging platform for game worlds, systems, agents, narratives and rules. It allows you to mod IDApTIK and other profiles with robust procedural generation and validation pipelines.
 
 ## Overview
 
